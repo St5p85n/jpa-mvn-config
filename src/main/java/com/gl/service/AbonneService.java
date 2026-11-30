@@ -3,6 +3,7 @@ package com.gl.service;
 import com.gl.model.Abonnee;
 import com.gl.repository.AbonneRepository;
 
+import java.util.List;
 import java.util.Scanner;
 
 public class AbonneService {
@@ -17,6 +18,13 @@ public class AbonneService {
         IO.println("Entrer le prenom");
 
         String prenom = IO.readln();
-        return new Abonnee(1L, nom, prenom);
+        return new Abonnee(null, nom, prenom);
+    }
+
+    public List<Abonnee> findAllAbonnee() {
+        return abonneRepository.findAllAbonne();
+    }
+    public void addAbonnee(Abonnee abonnee) {
+        abonneRepository.saveAbonne(abonnee);
     }
 }
