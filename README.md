@@ -1,0 +1,1 @@
+# ICI Vous trouverez la config minimum pour le JPA
